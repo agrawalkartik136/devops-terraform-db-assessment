@@ -9,49 +9,8 @@ The application is deployed behind an **Application Load Balancer (ALB)** and ru
 ---
 
 ## 🏗️ Architecture
-```
-                    Internet
-                        │
-                        ▼
-            Application Load Balancer
-                        │
-                    Listener (HTTP)
-                        │
-                        ▼
-                  Target Group
-                        │
-                        ▼
-                  ECS Service
-                        │
-                        ▼
-                ECS Fargate Task
-                        │
-                        ▼
-              Docker Container (NGINX)
 
-──────────────────────────────────────────
-
-               AWS VPC
-
-     Public Subnets
-     ├──────────────┐
-     │              │
- Internet Gateway   │
-                    │
-             Application Load Balancer
-
-     Private Subnets
-     ├──────────────┐
-     │              │
-   ECS Fargate Tasks
-     │
- CloudWatch Logs
-
- NAT Gateway
- IAM Roles
- Security Groups
-```
-
+![Architecture Diagram](screenshots/Architecture%20diagram.png)
 ---
 
 ## 🛠️ Tech Stack
